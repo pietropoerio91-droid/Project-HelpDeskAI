@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Login</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/htmx.org@1.9.12"></script>
+  <script src="https://cdn.jsdelivr.net/npm/sockjs-client@1/dist/sockjs.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/stompjs@2.3.3/lib/stomp.min.js"></script>
+</head>
+<body class="bg-slate-50 text-slate-800">
+<nav class="bg-white border-b border-slate-200">
+  <div class="max-w-6xl mx-auto px-4 py-3 flex justify-between">
+    <a href="/" class="font-bold">HelpDesk AI</a>
+    <div class="space-x-4">
+      <a href="/chat" class="text-sm">Chat</a>
+      <a href="/operator" class="text-sm">Operator</a>
+      <a href="/logout" class="text-sm text-red-600">Logout</a>
+    </div>
+  </div>
+</nav>
+<main class="max-w-6xl mx-auto p-4">
+
+<div class="max-w-md mx-auto bg-white shadow rounded-2xl p-6 mt-10">
+  <h1 class="text-xl font-bold mb-4">Login</h1>
+  <form method="post" action="/login">
+    <div class="mb-3">
+      <label class="block text-sm mb-1">Username</label>
+      <input name="username" class="w-full border rounded-xl p-2" />
+    </div>
+    <div class="mb-3">
+      <label class="block text-sm mb-1">Password</label>
+      <input name="password" type="password" class="w-full border rounded-xl p-2" />
+    </div>
+    <button class="w-full bg-slate-900 text-white rounded-xl py-2">Entra</button>
+  </form>
+  <div class="text-sm mt-3">Non hai un account? <a href="/register" class="underline">Registrati</a></div>
+  <div class="text-xs text-slate-500 mt-4">Demo: alice/password oppure op_it/password, ecc.</div>
+</div>
+
+</main>
+</body>
+</html>

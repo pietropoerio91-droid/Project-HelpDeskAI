@@ -1,0 +1,1 @@
+package com.example.helpdeskai.model; public enum Urgency { LOW, MEDIUM, HIGH }

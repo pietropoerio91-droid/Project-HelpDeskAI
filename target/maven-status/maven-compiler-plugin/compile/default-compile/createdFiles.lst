@@ -1,0 +1,17 @@
+com\example\helpdeskai\model\Urgency.class
+com\example\helpdeskai\model\Ticket.class
+com\example\helpdeskai\model\RouteResult.class
+com\example\helpdeskai\config\WebSocketConfig.class
+com\example\helpdeskai\ai\Router.class
+com\example\helpdeskai\service\RoleUtils.class
+com\example\helpdeskai\model\Department.class
+com\example\helpdeskai\config\RagConfig.class
+com\example\helpdeskai\model\Message.class
+com\example\helpdeskai\controller\PageController.class
+com\example\helpdeskai\controller\AuthController.class
+com\example\helpdeskai\service\TicketService.class
+com\example\helpdeskai\config\SecurityConfig.class
+com\example\helpdeskai\config\OllamaConfig.class
+com\example\helpdeskai\controller\ApiController.class
+com\example\helpdeskai\service\TriageService.class
+com\example\helpdeskai\HelpdeskAiApplication.class

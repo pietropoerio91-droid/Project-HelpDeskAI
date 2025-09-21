@@ -1,0 +1,1 @@
+package com.example.helpdeskai.model; public record RouteResult(String category, String urgency, String reason) {}
